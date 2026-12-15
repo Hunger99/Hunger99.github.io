@@ -29,7 +29,7 @@
         <ul class="nav-links">
           <li><a class="nav-link" aria-current="page" href="index.html">Home</a></li>
         </ul>
-        <a class="nav-link cv-link" href="assets/cv/CV-Tianyang-Luo-AI.pdf?v=15178b04f9f4" type="application/pdf" hreflang="en" aria-label="View English CV">CV</a>
+        <a class="nav-link cv-link" href="assets/cv/CV-Tianyang-Luo-AI.pdf?v=a3bf436aada5" type="application/pdf" hreflang="en" aria-label="View English CV">CV</a>
         <a class="lang-link" href="index-zh.html" hreflang="zh-CN" lang="zh-CN">[中文]</a>
         <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu">
           <i class="fas fa-bars" aria-hidden="true"></i>
@@ -131,18 +131,6 @@
           <hr class="section-rule">
           <ul class="timeline">
             <li class="entry">
-              <img class="entry-logo" src="assets/images/badges/ACM-UIUC.svg" alt="ACM @ UIUC" width="40" height="40">
-              <div class="entry-body">
-                <p class="entry-name">ACM @ UIUC</p>
-                <p class="entry-role">Club Practicum Project <span class="area">(Financial LLM Agents)</span></p>
-                <div class="entry-meta">
-                  <p class="entry-date">Sep. 2026 - Dec. 2026</p>
-                  <span class="entry-sep" aria-hidden="true">·</span>
-                  <p class="entry-place">Urbana-Champaign, IL, USA</p>
-                </div>
-              </div>
-            </li>
-            <li class="entry">
               <img class="entry-logo" src="assets/images/badges/CME.png" alt="CME Group Inc." width="40" height="40">
               <div class="entry-body">
                 <p class="entry-name">CME Group Inc.</p>
@@ -232,31 +220,39 @@
           </div>
         </article>
 
-      </div>
-    </section>
-
-    <!-- ===== Projects ===== -->
-    <section class="card pub-card">
-      <h2 class="pub-header"><i class="fas fa-flask" aria-hidden="true"></i> Projects</h2>
-      <div class="pub-list">
-
-        <!-- Agent Learning Flywheel, ACM Club practicum project -->
-        <article class="pub">
+        <!-- ExpHarness -->
+        <article class="pub" id="expharness">
           <div class="pub-grid">
             <div class="pub-media">
-              <a class="cover-media" href="assets/images/teasers/flywheel.svg" target="_blank" rel="noopener noreferrer" aria-label="Open Agent Learning Flywheel workflow">
-                <img src="assets/images/teasers/flywheel.svg" alt="Agent Learning Flywheel: analyze failed tasks, revise Skills and train LoRA when needed, compare versions and retain an update" loading="lazy" draggable="false">
+              <a class="cover-media" href="assets/images/teasers/expharness.png" target="_blank" rel="noopener noreferrer" aria-label="Open Figure 1 of ExpHarness" title="ExpHarness, Figure 1 (Feng et al., CC BY 4.0)">
+                <img src="assets/images/teasers/expharness.png" alt="ExpHarness framework showing the experience graph and the learned retrieval policy" style="object-fit: contain; background: white" loading="lazy" draggable="false">
               </a>
             </div>
             <div class="pub-text">
-              <h3 class="pub-title"><strong>Agent Learning Flywheel: Improving a Financial LLM Agent</strong></h3>
-              <p class="pub-venue">
-                <span><em>ACM Club practicum project, Sep. 2026 - Dec. 2026.</em></span>
+              <h3 class="pub-title"><strong>ExpHarness: Model-Agnostic Experience Learning through a Trainable Harness</strong></h3>
+              <p class="pub-authors">
+                <span class="other">Tao Feng</span>,
+                <span class="other">Chongrui Ye</span>,
+                <span class="other">Fangxu Yu</span>,
+                <span class="me"><strong>Tianyang Luo</strong></span>,
+                <span class="other">Jingjun Xu</span>,
+                <span class="other">Xueqiang Xu</span>,
+                <span class="other">Haozhen Zhang</span>,
+                <span class="other">Weizhi Zhang</span>,
+                <span class="other">Zijie Lei</span>,
+                <span class="other">Zhigang Hua</span>,
+                <span class="other">Yan Xie</span>,
+                <span class="other">Shuang Yang</span>,
+                <a class="author-link" href="https://jiaxuan.web.illinois.edu/" target="_blank" rel="noopener noreferrer">Jiaxuan You</a>
               </p>
-              <p class="pub-desc">Designed a Claude Code workflow for filing retrieval, financial calculations, and company analysis. Revise faulty Skills and use verified synthetic tool-use records for LoRA SFT if execution errors persist under sound rules. Both updates can occur in one round. Compare results on the same questions and check for regressions on held-out questions. Ran one LoRA update on a 27B model as a pilot.</p>
+              <p class="pub-venue">
+                <span class="venue-badge">arXiv 2026</span>
+              </p>
+              <p class="pub-desc">ExpHarness helps LLM agents reuse experience across tasks with frozen executor models. For each task, a learned retrieval policy selects strategies and failure lessons from an experience graph. Across the ALFWorld and AppWorld test tasks, ExpHarness and the S3 baseline achieved weighted average scores of 53.4% and 44.0%, respectively, with the same Qwen3-32B executor.</p>
               <div class="pub-links">
-                <a class="btn btn-project" href="projects/agent-learning-flywheel/?lang=en"><i class="fas fa-globe-americas" aria-hidden="true"></i>Project Page</a>
-                <a class="btn btn-sponsor" href="https://www.acm.illinois.edu/" target="_blank" rel="noopener noreferrer"><img src="assets/images/badges/ACM-UIUC.svg" alt="ACM @ UIUC">ACM Club Practicum Project</a>
+                <a class="btn btn-arxiv" href="https://arxiv.org/abs/2605.30712" target="_blank" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
+                <a class="btn btn-project" href="https://ulab-uiuc.github.io/ExpHarness/" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe-americas" aria-hidden="true"></i>Project Page</a>
+                <a class="btn btn-code" href="https://github.com/ulab-uiuc/ExpHarness" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
               </div>
             </div>
           </div>

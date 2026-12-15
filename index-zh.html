@@ -29,7 +29,7 @@
         <ul class="nav-links">
           <li><a class="nav-link" aria-current="page" href="index-zh.html">主页</a></li>
         </ul>
-        <a class="nav-link cv-link" href="assets/cv/CV-Tianyang-Luo-AI-zh.pdf?v=6c5353caccb0" type="application/pdf" hreflang="zh-CN" aria-label="查看中文 CV">CV</a>
+        <a class="nav-link cv-link" href="assets/cv/CV-Tianyang-Luo-AI-zh.pdf?v=071ee6748108" type="application/pdf" hreflang="zh-CN" aria-label="查看中文 CV">CV</a>
         <a class="lang-link" href="index.html" hreflang="en" lang="en">[English]</a>
         <button class="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false" aria-controls="mobile-menu">
           <i class="fas fa-bars" aria-hidden="true"></i>
@@ -131,18 +131,6 @@
           <hr class="section-rule">
           <ul class="timeline">
             <li class="entry">
-              <img class="entry-logo" src="assets/images/badges/ACM-UIUC.svg" alt="ACM @ UIUC" width="40" height="40">
-              <div class="entry-body">
-                <p class="entry-name">ACM @ UIUC</p>
-                <p class="entry-role">ACM Club 实践项目 <span class="area">（金融智能体学习飞轮）</span></p>
-                <div class="entry-meta">
-                  <p class="entry-date">2026 年 9 月 - 2026 年 12 月</p>
-                  <span class="entry-sep" aria-hidden="true">·</span>
-                  <p class="entry-place">美国伊利诺伊州厄巴纳-香槟</p>
-                </div>
-              </div>
-            </li>
-            <li class="entry">
               <img class="entry-logo" src="assets/images/badges/CME.png" alt="芝加哥商业交易所 (CME Group)" width="40" height="40">
               <div class="entry-body">
                 <p class="entry-name">芝加哥商业交易所 (CME Group)</p>
@@ -232,31 +220,39 @@
           </div>
         </article>
 
-      </div>
-    </section>
-
-    <!-- ===== Projects ===== -->
-    <section class="card pub-card">
-      <h2 class="pub-header"><i class="fas fa-flask" aria-hidden="true"></i> 项目</h2>
-      <div class="pub-list">
-
-        <!-- Agent Learning Flywheel, ACM Club practicum project -->
-        <article class="pub">
+        <!-- ExpHarness -->
+        <article class="pub" id="expharness">
           <div class="pub-grid">
             <div class="pub-media">
-              <a class="cover-media" href="assets/images/teasers/flywheel-zh.svg" target="_blank" rel="noopener noreferrer" aria-label="打开金融智能体学习飞轮流程图">
-                <img src="assets/images/teasers/flywheel-zh.svg" alt="金融智能体学习飞轮：分析失败任务，修改 Skill，执行仍出错时训练 LoRA，比较新旧版本并决定是否保留更新" loading="lazy" draggable="false">
+              <a class="cover-media" href="assets/images/teasers/expharness.png" target="_blank" rel="noopener noreferrer" aria-label="打开 ExpHarness 论文图 1" title="ExpHarness, Figure 1 (Feng et al., CC BY 4.0)">
+                <img src="assets/images/teasers/expharness.png" alt="ExpHarness 框架图：经验图和训练得到的检索策略" style="object-fit: contain; background: white" loading="lazy" draggable="false">
               </a>
             </div>
             <div class="pub-text">
-              <h3 class="pub-title"><strong>金融智能体学习飞轮</strong></h3>
-              <p class="pub-venue">
-                <span><em>ACM Club 实践项目，2026 年 9 月 - 2026 年 12 月。</em></span>
+              <h3 class="pub-title"><strong>ExpHarness: Model-Agnostic Experience Learning through a Trainable Harness</strong></h3>
+              <p class="pub-authors">
+                <span class="other">Tao Feng</span>,
+                <span class="other">Chongrui Ye</span>,
+                <span class="other">Fangxu Yu</span>,
+                <span class="me"><strong>Tianyang Luo</strong></span>,
+                <span class="other">Jingjun Xu</span>,
+                <span class="other">Xueqiang Xu</span>,
+                <span class="other">Haozhen Zhang</span>,
+                <span class="other">Weizhi Zhang</span>,
+                <span class="other">Zijie Lei</span>,
+                <span class="other">Zhigang Hua</span>,
+                <span class="other">Yan Xie</span>,
+                <span class="other">Shuang Yang</span>,
+                <a class="author-link" href="https://jiaxuan.web.illinois.edu/" target="_blank" rel="noopener noreferrer">Jiaxuan You</a>
               </p>
-              <p class="pub-desc">为金融智能体设计改进流程，覆盖财报检索、财务计算和公司研究。Skill 写错就改 Skill。规则正确但模型仍做错，就合成并核验工具执行记录，用于 LoRA SFT。同一轮可先改 Skill 再训练。重做同一批检查题，再用留出题检查成绩有没有下降。已在 27B 模型上试跑一次 LoRA 更新。</p>
+              <p class="pub-venue">
+                <span class="venue-badge">arXiv 2026</span>
+              </p>
+              <p class="pub-desc">ExpHarness 让大模型智能体复用过去任务的经验，执行模型的参数保持冻结。经验图保存成功执行的策略和失败执行的教训。训练得到的检索策略按任务从图中选取经验。在 ALFWorld 和 AppWorld 上，ExpHarness 与基线方法 S3 均使用 Qwen3-32B，加权平均得分分别为 53.4% 和 44.0%。</p>
               <div class="pub-links">
-                <a class="btn btn-project" href="projects/agent-learning-flywheel/?lang=zh"><i class="fas fa-globe-americas" aria-hidden="true"></i>项目主页</a>
-                <a class="btn btn-sponsor" href="https://www.acm.illinois.edu/" target="_blank" rel="noopener noreferrer"><img src="assets/images/badges/ACM-UIUC.svg" alt="ACM @ UIUC">ACM Club 实践项目</a>
+                <a class="btn btn-arxiv" href="https://arxiv.org/abs/2605.30712" target="_blank" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
+                <a class="btn btn-project" href="https://ulab-uiuc.github.io/ExpHarness/" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe-americas" aria-hidden="true"></i>项目主页</a>
+                <a class="btn btn-code" href="https://github.com/ulab-uiuc/ExpHarness" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>代码</a>
               </div>
             </div>
           </div>
